@@ -24,6 +24,7 @@ data/private/
 models/*.joblib
 models/*.pkl
 data/raw/ 
+data/augmented/
 *.zip
 
 # ---- Editors and OS ----
